@@ -24,12 +24,10 @@ submit an Issue in the relevant repository. Follow the issue template for submit
 
 - For the GNU MathProg version, please create a new issue
   [here](http://github.com/OSeMOSYS/OSeMOSYS_GNU_MathProg/issues/new).
-- For the GAMS version, please create a new issue
-  [here](http://github.com/OSeMOSYS/OSeMOSYS_GAMS/issues/new).
-- For the Pyomo version, please create a new issue
-  [here](http://github.com/OSeMOSYS/OSeMOSYS_Pyomo/issues/new).
 - For the PuLP version, please create a new issue
   [here](http://github.com/OSeMOSYS/OSeMOSYS_PuLP/issues/new).
+
+The GAMS and Pyomo implementations are archived and no longer accept issues.
 
 If you find a more fundamental issue which you think is related with the
 formulation of OSeMOSYS, please submit the issue

@@ -4,7 +4,7 @@
 
 Welcome to OSeMOSYS - the Open Source energy MOdelling SYStem. This source code
 repository contains the Apache-2.0 licensed source-code for the different
-implementations of OSeMOSYS - GNU MathProg, Pyomo, PuLP and GAMS.
+implementations of OSeMOSYS. The actively maintained implementations are GNU MathProg and PuLP.
 
 For an in-depth introduction to the underlying model and its structure, you can
 read the [original paper](https://www.sciencedirect.com/science/article/abs/pii/S0301421511004897)
@@ -46,6 +46,19 @@ cd <name_of_folder>
 git clone https://github.com/OSeMOSYS/OSeMOSYS --recurse-submodules
 # obtain the OSeMOSYS repository code and submodules all in one line
 ```
+
+## Maintained implementations
+
+- [OSeMOSYS_GNU_MathProg](https://github.com/OSeMOSYS/OSeMOSYS_GNU_MathProg)
+- [OSeMOSYS_PuLP](https://github.com/OSeMOSYS/OSeMOSYS_PuLP)
+
+## Archived implementations
+
+The following implementations are no longer maintained. They are kept read-only
+for reference and may not include recent changes to the OSeMOSYS formulation:
+
+- [OSeMOSYS_GAMS](https://github.com/OSeMOSYS/OSeMOSYS_GAMS)
+- [OSeMOSYS_Pyomo](https://github.com/OSeMOSYS/OSeMOSYS_Pyomo)
 
 ## Contributing
 
