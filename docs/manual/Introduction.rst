@@ -47,8 +47,8 @@ capacity factor, minimum load, etc.).
 The original OSeMOSYS code is written in GNU MathProg, a high level mathematical programming language,
 yet straightforward enough to be understandable by all kinds of users, expert or not in linear programming.
 In its full version, the code consists of 700 text lines, highly resembling algebraic expressions.
-Further parallel versions of the code have been written in GAMS and Python,
-for better connection to the respective families of users and coders.
+Parallel versions of the code were also written in GAMS and Python (Pyomo). These are no longer maintained 
+and are archived on GitHub for reference.
 The open source solver GLPK may be used for translating the models in matrices,
 finding the optimal solution and printing the numerical outputs.
 
