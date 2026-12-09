@@ -1,6 +1,7 @@
 # OSeMOSYS - Open Source Energy Modelling System
 
 [![Documentation Status](https://readthedocs.org/projects/osemosys/badge/?version=latest)](https://osemosys.readthedocs.io/en/latest/?badge=latest)
+[![Tests](https://github.com/OSeMOSYS/OSeMOSYS/actions/workflows/tests.yml/badge.svg)](https://github.com/OSeMOSYS/OSeMOSYS/actions/workflows/tests.yml)
 
 Welcome to OSeMOSYS - the Open Source energy MOdelling SYStem. This source code
 repository contains the Apache-2.0 licensed source-code for the different
