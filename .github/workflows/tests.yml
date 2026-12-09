@@ -1,0 +1,37 @@
+name: Tests
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  utopia:
+    name: UTOPIA on ${{ matrix.model }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [osemosys, osemosys_short, osemosys_fast]
+
+    steps:
+      - name: Get the code, including the GNU MathProg submodule
+        uses: actions/checkout@v7
+        with:
+          submodules: true
+
+      - name: Install the GLPK solver
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y glpk-utils
+          glpsol --version | head -1
+
+      - name: Solve UTOPIA with ${{ matrix.model }}
+        run: |
+          mkdir -p results
+          glpsol -m OSeMOSYS_GNU_MathProg/src/${{ matrix.model }}.txt \
+                 -d OSeMOSYS_GNU_MathProg/tests/utopia.txt \
+                 -o utopia_report.txt | tee solver_log.txt
+          grep -q "OPTIMAL LP SOLUTION FOUND" solver_log.txt
+          grep "Objective" utopia_report.txt
